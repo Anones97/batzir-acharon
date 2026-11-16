@@ -1,0 +1,76 @@
+@import url("fonts.css");
+:root{--ink:#1d1b18;--paper:#fbf8f1;--red:#8b1e1e;--police:#1f3a5f;--muted:#6b645a}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Heebo',sans-serif;color:var(--ink);background:#2b2622 url() ;direction:rtl}
+.screen-bar{position:sticky;top:0;z-index:10;background:#151210;color:#f3e9d6;padding:10px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;box-shadow:0 2px 10px #0008}
+.screen-bar a,.screen-bar button{color:#f3e9d6;text-decoration:none;font:inherit}
+.screen-bar .title{font-family:'Frank Ruhl Libre',serif;font-weight:900;font-size:20px;margin-inline-end:auto}
+.btn{background:var(--red);color:#fff!important;border:0;border-radius:6px;padding:8px 16px;cursor:pointer;font-weight:700;font-size:15px}
+.btn.ghost{background:transparent;border:1px solid #f3e9d6}
+.pages{padding:24px 0 60px;display:flex;flex-direction:column;align-items:center;gap:22px}
+.page{width:210mm;height:296mm;background:var(--paper);position:relative;overflow:hidden;padding:13mm 14mm 12mm;box-shadow:0 6px 24px #000a;font-size:10.6pt;line-height:1.5}
+.page.white{background:#fff}
+.docid{position:absolute;top:6mm;left:8mm;font:700 9pt 'IBM Plex Sans Hebrew',sans-serif;color:#fff;background:var(--ink);padding:2px 8px;border-radius:3px;letter-spacing:.5px}
+.docid.b{background:var(--red)}
+.foot{position:absolute;bottom:6mm;right:14mm;left:14mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--muted);border-top:1px solid #0002;padding-top:2mm}
+h1,h2,h3{font-family:'Frank Ruhl Libre',serif;margin:0 0 .4em}
+h1{font-size:24pt;font-weight:900}h2{font-size:16pt}h3{font-size:12.5pt}
+p{margin:.35em 0}
+.small{font-size:8.6pt}.muted{color:var(--muted)}
+.letterhead{display:flex;align-items:center;gap:12px;border-bottom:3px double var(--police);padding-bottom:6px;margin-bottom:10px;color:var(--police)}
+.letterhead .seal{width:56px;height:56px;border-radius:50%;border:3px solid var(--police);display:flex;align-items:center;justify-content:center;font:900 9pt 'Frank Ruhl Libre';text-align:center;line-height:1.05}
+.letterhead .org{font:700 13pt 'Frank Ruhl Libre';line-height:1.25}
+.letterhead .org small{display:block;font:400 9pt 'Heebo';color:#3a4a60}
+.letterhead .meta{margin-inline-start:auto;font-size:8.5pt;text-align:left;direction:rtl}
+.classified{display:inline-block;border:2px solid var(--red);color:var(--red);font:900 11pt 'Heebo';padding:1px 10px;transform:rotate(-4deg);letter-spacing:2px}
+.stamp{position:absolute;border:3px solid #a3262acc;color:#a3262acc;font:900 15pt 'Heebo';padding:2px 12px;transform:rotate(-12deg);letter-spacing:2px;border-radius:4px}
+table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #0003;padding:3px 6px;text-align:right;vertical-align:top}
+th{background:#0000000d;font-weight:700}
+table.log{font-family:'IBM Plex Sans Hebrew',monospace;font-size:9pt}
+table.log td{border:0;border-bottom:1px dotted #0003;padding:2px 6px}
+.qa p{margin:.25em 0}
+.qa .q{font-weight:700;color:var(--police)}
+.qa .q::before{content:"ש: "}
+.qa .a::before{content:"ת: ";font-weight:700}
+.note{background:#fff7d6;border-inline-start:4px solid #d8a800;padding:4px 8px;font-size:9.4pt}
+.photo{background:#fff;padding:6px 6px 4px;box-shadow:0 2px 6px #0004;display:inline-block}
+.photo img{display:block;width:100%}
+.photo .cap{font-size:8.5pt;padding-top:3px;color:#333}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8mm}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5mm}
+.hand-miri{font-family:'Playpen Sans Hebrew',cursive;color:#1a3d8f}
+.hand-gid{margin:0;font-family:'Amatic SC',cursive;font-weight:700;color:#222;font-size:17pt;line-height:1.25}
+.hand-noa{font-family:'Karantina',cursive;font-size:15pt;color:#3b2a0a;line-height:1.2}
+.ink{color:#1a3d8f}
+/* whatsapp */
+.wa{background:#e9e2d5;border-radius:8px;padding:6px 8px;font-family:'Heebo';font-size:9.2pt}
+.wa .hdr{background:#075e54;color:#fff;margin:-6px -8px 6px;padding:5px 10px;border-radius:8px 8px 0 0;font-weight:700}
+.wa .day{text-align:center;margin:4px 0}.wa .day span{background:#d8ecf6;padding:1px 8px;border-radius:6px;font-size:8pt}
+.wa .m{max-width:78%;padding:3px 8px 2px;border-radius:7px;margin:3px 0;box-shadow:0 1px 0 #0002;width:fit-content}
+.wa .out{background:#dcf8c6;margin-inline-start:auto}
+.wa .in{background:#fff}
+.wa .t{font-size:7.4pt;color:#777;text-align:left;margin-top:-1px}
+.wa .sys{text-align:center;font-size:8pt;color:#555;font-style:italic}
+/* newspaper */
+.news{font-family:'David Libre',serif;columns:3;column-gap:6mm;column-rule:1px solid #0003;font-size:9.6pt;line-height:1.38;text-align:justify}
+.mast{text-align:center;border-bottom:3px solid #000;border-top:1px solid #000;margin-bottom:6px}
+.mast .n{font:900 34pt 'Frank Ruhl Libre';line-height:1.1}
+.news h3{font-family:'Frank Ruhl Libre';break-after:avoid}
+.secret-cover{display:none}
+@media screen{
+  .print-only{display:none!important}
+  .secret-cover{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;width:210mm;min-height:120mm;background:#1b1714;color:#f3e9d6;border:2px dashed #8b1e1e;text-align:center;padding:20px;margin-top:30px}
+}
+@page{size:A4;margin:8mm}
+@media print{
+  body{background:none}
+  .screen-bar,.screen-only{display:none!important}
+  .pages{padding:0;gap:0;display:block}
+  .page{box-shadow:none;page-break-after:always;break-after:page;margin:0}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
+/* print: scaled page with a safety margin, so dialog margins or Letter paper never split a page */
+@media print{.page{zoom:.88;margin:0 auto!important}.page:last-child{break-after:auto;page-break-after:auto}}
