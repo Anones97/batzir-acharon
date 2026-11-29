@@ -74,3 +74,9 @@ table.log td{border:0;border-bottom:1px dotted #0003;padding:2px 6px}
 
 /* print: scaled page with a safety margin, so dialog margins or Letter paper never split a page */
 @media print{.page{zoom:.88;margin:0 auto!important}.page:last-child{break-after:auto;page-break-after:auto}}
+
+/* black & white print: plain white paper, no fills */
+.bw .page{background:#fff!important}
+.bw .page *{background:transparent!important;box-shadow:none!important;text-shadow:none!important;color:#000!important}
+.bw .page [style*="border:6mm"]{border-width:1.5mm!important}
+.bw .page svg rect{fill:#fff!important}
