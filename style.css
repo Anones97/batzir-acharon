@@ -68,7 +68,8 @@ table.log td{border:0;border-bottom:1px dotted #0003;padding:2px 6px}
   body{background:none}
   .screen-bar,.screen-only{display:none!important}
   .pages{padding:0;gap:0;display:block}
-  .page{box-shadow:none;page-break-after:always;break-after:page;margin:0}
+  .page{box-shadow:none;page-break-after:auto;break-after:auto;margin:0}
+  .page ~ .page{page-break-before:always;break-before:page}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 
